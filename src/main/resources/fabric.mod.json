@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "smarttools",
+  "version": "1.0.0",
+  "name": "SmartTools",
+  "description": "Passive utility tool-swapping mod.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.smarttools.SmartToolsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=26.2",
+    "fabric-api": "*"
+  }
+}

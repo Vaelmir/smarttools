@@ -1,0 +1,14 @@
+.gradle/
+build/
+*.jar
+*.class
+*.iml
+.idea/
+out/
+*.log
+*.war
+*.ear
+*.ctxt
+.mtj.tmp/
+hs_err_pid*
+replay_pid*
